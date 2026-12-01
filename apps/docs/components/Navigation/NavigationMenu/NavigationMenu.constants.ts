@@ -3378,6 +3378,10 @@ export const integrations: NavMenuConstant = {
       name: 'Build Your Own',
       items: [
         {
+          name: 'Build a Supabase Integration',
+          url: '/guides/integrations/build-a-supabase-integration',
+        },
+        {
           name: 'Supabase OAuth Integration',
           url: '/guides/integrations/build-a-supabase-oauth-integration',
           items: [
@@ -3660,6 +3664,17 @@ export const reference_kotlin_v3 = {
   pkg: {
     name: '@supabase-community/supabase-kt',
     repo: 'https://github.com/supabase-community/supabase-kt',
+  },
+}
+
+export const reference_kotlin_v4 = {
+  icon: 'reference-kotlin',
+  title: 'kotlin',
+  url: 'guides/reference/kotlin',
+  parent: '/reference',
+  pkg: {
+    name: 'supabase-kt',
+    repo: 'https://github.com/supabase/supabase-kt',
   },
 }
 
